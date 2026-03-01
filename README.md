@@ -1,33 +1,46 @@
-# todo-angular-dotnet
+# Todo Application
 
-A simple full-stack Todo application built with **ASP.NET Core Minimal API** and **Angular**.
+The application is a simple full-stack Todo list system demonstrating clean architecture, API design, and frontend integration.
 
 ---
 
-## Backend
+## Tech Stack
+
+### Backend
+- ASP.NET Core Web API (Minimal API)
+- In-memory data storage
+- MediatR (CQRS pattern)
+- xUnit unit tests
+- Swagger API documentation
+
+### Frontend
+- Angular (standalone components)
+- Service-based API communication
+- Reactive UI updates
+
+---
+
+## Features
+
+- View todo items
+- Add new todos
+- Delete todos
+- Backend in-memory storage (no database required)
+
+---
+
+## How to Run
+
+### Backend
 
 ```bash
-dotnet new web -n backend
 cd backend
-dotnet add package MediatR.Extensions.Microsoft.DependencyInjection
-dotnet add package Swashbuckle.AspNetCore
 dotnet run
 
-dotnet new xunit -n Backend.Tests
-dotnet add Backend.Tests reference backend
-dotnet add package xunit
-dotnet add package xunit.runner.visualstudio
-dotnet add package Microsoft.NET.Test.Sdk
-dotnet test .\Backend.Tests
-
-
-ng new frontend --standalone --style=scss --routing
+Frontend
 cd frontend
-ng g s services/todo
-ng g c pages/todos --standalone --flat
-npm run start
+npm install
+npm start
 
-Run backend: dotnet run (inside backend)
-Run frontend: npm run start (inside frontend)  
-
-
+Notes
+This solution follows clean architecture principles and focuses on simplicity, readability, and maintainability as required by the assessment.
