@@ -1,4 +1,6 @@
-# Todo Application
+# Global360 Technical Assessment – Todo Application
+
+This repository contains my submission for the Global360 technical assessment.
 
 The application is a simple full-stack Todo list system demonstrating clean architecture, API design, and frontend integration.
 
